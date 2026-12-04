@@ -1,21 +1,24 @@
-import Header from "@/components/Header";
+import type { Metadata } from "next";
 import Hero from "@/components/Hero";
-import Menu from "@/components/Menu";
-import Story from "@/components/Story";
-import Visit from "@/components/Visit";
-import Footer from "@/components/Footer";
+import HomeLinks from "@/components/HomeLinks";
+import PhotoGallery from "@/components/PhotoGallery";
+import SeasonalSpotlight from "@/components/SeasonalSpotlight";
+import SiteLayout from "@/components/SiteLayout";
+import { createPageMetadata } from "@/data/seo";
+
+export const metadata: Metadata = createPageMetadata(
+  "Coffee & Bakery in Vadaj, Ahmedabad",
+  "Visit Bluebird Cafe in Vadaj, Ahmedabad for coffee, fresh bakes, daily specials, and a welcoming neighborhood cafe.",
+  "/",
+);
 
 export default function Home() {
   return (
-    <>
-      <Header />
-      <main id="top">
+    <SiteLayout>
         <Hero />
-        <Menu />
-        <Story />
-        <Visit />
-      </main>
-      <Footer />
-    </>
+        <SeasonalSpotlight />
+        <PhotoGallery />
+        <HomeLinks />
+    </SiteLayout>
   );
 }

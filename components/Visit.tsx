@@ -18,7 +18,7 @@ export default function Visit() {
           </p>
           <a
             className="visit__map-link"
-            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.address.join(", "))}`}
+            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapQuery)}`}
             target="_blank"
             rel="noreferrer"
           >
@@ -39,6 +39,15 @@ export default function Visit() {
             </tbody>
           </table>
         </div>
+      </div>
+      <div className="wrap visit__map-wrap">
+        <iframe
+          className="visit__map"
+          title="Map showing Bluebird's reference location near Café Coffee Day in Vadaj, Ahmedabad"
+          src={`https://maps.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&output=embed`}
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+        />
       </div>
     </section>
   );

@@ -2,8 +2,9 @@ export const site = {
   name: "Bluebird",
   descriptor: "Coffee bar & bakery",
   tagline:
-    "Small-batch coffee and same-morning bakes, on the corner of Mill Street.",
-  address: ["14 Mill Street", "Old Town"],
+    "Good coffee, fresh bakes, and a welcoming neighborhood spot in Vadaj.",
+  address: ["Near Café Coffee Day, Vadaj", "Ahmedabad, Gujarat, India"],
+  mapQuery: "Café Coffee Day, Vadaj, Ahmedabad, Gujarat, India",
   phone: "+00 000 000 0000",
   email: "hello@bluebird.example",
   instagram: "@bluebirdcoffeebar",

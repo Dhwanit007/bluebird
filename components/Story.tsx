@@ -1,8 +1,6 @@
-import { facts } from "@/data/site";
-
 export default function Story() {
   return (
-    <section id="story" className="section story" aria-labelledby="story-title">
+    <section className="section story" aria-labelledby="story-title">
       <div className="wrap story__grid">
         <div className="story__visual">
           <img
@@ -11,7 +9,7 @@ export default function Story() {
             alt="A welcoming neighborhood cafe ready for the morning"
             loading="lazy"
           />
-          <p className="story__photo-note">Your corner of Mill Street</p>
+          <p className="story__photo-note">A neighborhood place to pause</p>
         </div>
 
         <div>
@@ -20,18 +18,11 @@ export default function Story() {
             Neighbors first.<br />Coffee people always.
           </h2>
           <p className="story__body">
-            Bluebird started with one espresso machine in a bakery doorway.
-            These days, we still buy small lots, roast them ourselves, and
-            bake before the doors open. Fresh is the only trick we know.
+            Bluebird is a neighborhood coffee bar and bakery made for the
+            everyday moments: a first cup, a fresh pastry, or a familiar face
+            behind the counter. Come as you are and stay for a little while.
           </p>
-          <dl className="facts">
-            {facts.map((f) => (
-              <div key={f.term} className="facts__row">
-                <dt>{f.term}</dt>
-                <dd>{f.detail}</dd>
-              </div>
-            ))}
-          </dl>
+          <a className="btn btn--coffee story__link" href="/visit/">Come say hello</a>
         </div>
       </div>
     </section>

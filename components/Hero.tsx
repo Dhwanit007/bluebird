@@ -6,14 +6,14 @@ export default function Hero() {
       <section className="hero" aria-labelledby="hero-title">
         <div className="wrap hero__grid">
           <div className="hero__content">
-            <p className="eyebrow hero__descriptor">{site.descriptor} · Old Town</p>
+            <p className="eyebrow hero__descriptor">{site.descriptor} · Ahmedabad</p>
             <h1 id="hero-title" className="hero__title">
               Good coffee,<br /><em>good mornings.</em>
             </h1>
             <p className="hero__copy">{site.tagline}</p>
             <div className="hero__actions">
-              <a className="btn btn--coffee" href="#menu">Explore the menu</a>
-              <a className="btn btn--line" href="#visit">Come on in</a>
+              <a className="btn btn--coffee" href="/menu/">Explore the menu</a>
+              <a className="btn btn--line" href="/visit/">Come on in</a>
             </div>
           </div>
 
